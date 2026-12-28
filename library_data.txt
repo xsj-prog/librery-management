@@ -1,0 +1,14 @@
+LIBRARY_DATA 3
+7
+Book 1 "C++ Primer" "Stanley Lippman" 3 2 "" ""
+Book 2 "Effective C++" "Scott Meyers" 2 2 "" ""
+Book 7 "The C++ Programming Language" "Bjarne Stroustrup" 2 2 "" ""
+Magazine 3 "C++ Journal" "2026-12" 5 5
+EBook 4 "Modern C++" "Nicolai Josuttis" 8 8 "EPUB" "" ""
+AudioBook 5 "Clean Code" "Bob Martin" 2 2 600 "" ""
+ReferenceBook 6 "C++ Standard Library" "ISO Committee" 1 1 "C++ reference" "" ""
+1
+1 "xsj" 1 1
+2
+1 "xsj" 1 "Book" "C++ Primer" 1796354523 1796357273 1
+1 "xsj" 1 "Book" "C++ Primer" 1796358135 0 0
